@@ -1,0 +1,13 @@
+code,type,text,marks,topic,category,option_a,option_b,option_c,option_d,correct,model_answer,tags
+JAVA-01,SINGLE,Which keyword is used to inherit a class in Java?,2,Java,OOP,implements,extends,inherits,super,B,,java;oop;inheritance;easy
+JAVA-02,SINGLE,What is the default value of an int instance variable in Java?,2,Java,Basics,null,0,1,undefined,B,,java;basics;easy
+JAVA-03,MULTIPLE,Which of these are primitive data types in Java?,3,Java,Basics,int,String,boolean,Integer,A;C,,java;basics;data-types;medium
+JAVA-04,SINGLE,Which method is the entry point of a Java application?,2,Java,Basics,start(),main(),run(),init(),B,,java;basics;easy
+JAVA-05,SINGLE,In Java which keyword lets a class inherit from another class?,2,Java,OOP,implements,extends,inherits,super,B,,java;oop;inheritance;easy
+JAVA-06,SINGLE,Which collection does not allow duplicate elements?,2,Java,Collections,ArrayList,LinkedList,HashSet,Vector,C,,java;collections;medium
+JAVA-07,SINGLE,What is the default value of an int instance variable in Java?,2,Java,Basics,null,0,1,undefined,B,,java;basics;easy
+JAVA-08,DESCRIPTIVE,Explain the difference between method overloading and method overriding in Java.,5,Java,OOP,,,,,,"Overloading: same method name, different parameters, resolved at compile time. Overriding: subclass redefines a parent method with the same signature, resolved at run time.",java;oop;polymorphism;hard
+JAVA-09,SINGLE,Which exception is thrown when a program divides an integer by zero?,2,Java,Exceptions,NullPointerException,ArithmeticException,IOException,NumberFormatException,B,,java;exceptions;easy
+JAVA-10,DESCRIPTIVE,Describe how method overriding differs from method overloading in Java with an example.,5,Java,OOP,,,,,,"Overriding replaces a parent method in a subclass (same signature, run-time binding). Overloading defines methods with the same name but different parameter lists (compile-time binding).",java;oop;polymorphism;hard
+JAVA-11,SINGLE,Which interface must a class implement so it can run in a separate thread?,2,Java,Multithreading,Runnable,Callable,Serializable,Comparable,A,,java;threads;medium
+JAVA-12,SINGLE,Which Java collection class does not permit duplicate values?,2,Java,Collections,ArrayList,LinkedList,HashSet,Vector,C,,java;collections;medium
