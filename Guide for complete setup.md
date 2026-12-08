@@ -1,6 +1,5 @@
 # Secure Online Exam System: Local Test Guide by Role
 
-Dec 8, 2026 · @Rakesh
 
 ## Overview
 
