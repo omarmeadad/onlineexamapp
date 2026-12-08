@@ -1,0 +1,6 @@
+code,type,text,marks,topic,category,option_a,option_b,option_c,option_d,correct,model_answer,tags
+ML-101,SINGLE,Which loss function is standard for binary classification?,2,Machine Learning,AI,Mean squared error,Binary cross-entropy,Hinge loss only for regression,Mean absolute error,B,,machine-learning;loss-functions;easy
+ML-102,MULTIPLE,Which of these help with class imbalance?,3,Machine Learning,AI,Class weights,Oversampling the minority class (e.g. SMOTE),Using accuracy as the only metric,Undersampling the majority class,A;B;D,,machine-learning;imbalanced-data;medium
+ML-103,SINGLE,What does the k in k-means represent?,2,Machine Learning,AI,The number of features,The number of clusters,The number of iterations,The number of neighbours,B,,machine-learning;unsupervised-learning;easy
+DL-101,SINGLE,Which layer type is used to map token ids to dense vectors?,2,Deep Learning,AI,Embedding layer,Pooling layer,Dropout layer,Softmax layer,A,,deep-learning;nlp;embeddings;easy
+DL-102,DESCRIPTIVE,Describe how early stopping prevents overfitting and what it monitors.,5,Deep Learning,AI,,,,,,Training stops when validation loss stops improving for a set patience; the best weights on validation data are kept.,deep-learning;regularisation;medium

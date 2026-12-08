@@ -1,0 +1,4 @@
+code,type,text,marks,topic,category,option_a,option_b,option_c,option_d,correct,model_answer
+UI-1,SINGLE,Which HTTP method is idempotent?,2,Web,Fundamentals,POST,PUT,PATCH,CONNECT,B,
+UI-2,MULTIPLE,Which are hashing algorithms?,3,Security,Crypto,SHA-256,AES,bcrypt,RSA,A;C,
+UI-3,SINGLE,Broken row,1,Web,Fundamentals,a,b,,,A;B,

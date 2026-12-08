@@ -1,0 +1,7 @@
+code,type,text,marks,topic,category,option_a,option_b,option_c,option_d,correct,model_answer
+OK-1,SINGLE,Valid row,1,Web,Basics,a,b,,,A,
+BAD-1,SINGLE,Two correct answers,1,Web,Basics,a,b,,,A;B,
+BAD-2,MULTIPLE,Only one option,1,Web,Basics,a,,,,A,
+BAD-3,SINGLE,,1,Web,Basics,a,b,,,A,
+BAD-4,DESCRIPTIVE,Negative marks,-2,Web,Basics,,,,,,
+BAD-5,ESSAY,Unknown type,1,Web,Basics,,,,,,
