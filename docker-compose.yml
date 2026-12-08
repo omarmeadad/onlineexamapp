@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16
+    restart: always
+    env_file: .env
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: ./api
+    restart: always
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      NODE_ENV: production
+      # Owner account: used only to run migrations and the seed.
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      # Restricted runtime account: cannot UPDATE or DELETE audit_log.
+      APP_DATABASE_URL: postgresql://exam_app:${APP_DB_PASSWORD}@db:5432/${POSTGRES_DB}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD}
+      SESSION_SECRET: ${SESSION_SECRET}
+      SEED_PASSWORD: ${SEED_PASSWORD}
+      # Plain HTTP on 8080, so the cookie can't be Secure. Set "true" if you put HTTPS in front.
+      COOKIE_SECURE: "false"
+      ALLOWED_ORIGINS: http://localhost:8080
+
+  web:
+    build: ./web
+    restart: always
+    depends_on: [api]
+    ports: ["8080:8080"]
+
+volumes:
+  pgdata:

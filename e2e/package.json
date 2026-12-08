@@ -1,0 +1,17 @@
+{
+  "name": "exam-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "record": "sh scripts/record.sh",
+    "fixtures": "python3 scripts/make_camera_fixtures.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "pg": "^8.23.1",
+    "typescript": "5.9"
+  }
+}

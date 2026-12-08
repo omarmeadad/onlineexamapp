@@ -1,0 +1,250 @@
+generator client {
+  provider = "prisma-client"
+  output              = "../src/generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  FACULTY
+  INVIGILATOR
+  EVALUATOR
+  STUDENT
+}
+
+enum QuestionType {
+  SINGLE
+  MULTIPLE
+  DESCRIPTIVE
+}
+
+enum ExamStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+  AUTO_SUBMITTED
+}
+
+enum ResultStatus {
+  DRAFT
+  APPROVED
+}
+
+enum EventType {
+  TAB_SWITCH
+  FULLSCREEN_EXIT
+  COPY
+  PASTE
+  RIGHT_CLICK
+  REFRESH
+  RECONNECT
+  SECOND_SESSION
+  PHONE_DETECTED
+  NO_FACE
+  MULTIPLE_FACES
+  LOOKING_AWAY
+  TALKING
+  CAMERA_OFF
+  MIC_OFF
+  SCREEN_SHARE_STOPPED
+  GADGET_DETECTED
+}
+
+model User {
+  id           String    @id @default(uuid())
+  email        String    @unique @db.VarChar(254)
+  name         String
+  passwordHash String    @db.VarChar(255)
+  roles        Role[]
+  batch        String?   @db.VarChar(60) // student group, e.g. "BSIT-2026-A"
+  isActive     Boolean   @default(true)
+  failedLogins Int       @default(0)
+  lockedUntil  DateTime?
+  createdAt    DateTime  @default(now())
+
+  enrolments Enrolment[]
+  attempts   Attempt[]
+
+  @@index([batch])
+}
+
+model Question {
+  id          String       @id @default(uuid())
+  code        String       @unique @db.VarChar(40)
+  type        QuestionType
+  text        String
+  marks       Decimal      @db.Decimal(5, 2)
+  topic       String
+  category    String
+  modelAnswer String?
+  tags        String[]     @default([]) // lowercase, e.g. ["deep-learning", "cnn", "medium"]
+  embedding   Float[]      @default([]) @db.Real // all-MiniLM-L6-v2 sentence embedding of `text` (384), for duplicate detection
+  version     Int          @default(1)
+  locked      Boolean      @default(false)
+  createdAt   DateTime     @default(now())
+
+  options Option[]
+  exams   ExamQuestion[]
+
+  @@index([tags], type: Gin)
+}
+
+model Option {
+  id         String   @id @default(uuid())
+  questionId String
+  text       String
+  isCorrect  Boolean
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+}
+
+model ImportBatch {
+  id           String    @id @default(uuid())
+  uploadedById String
+  filename     String
+  validRows    Json
+  errors       Json
+  duplicates   Json? // AI duplicate report shown in the preview, keyed by question code
+  examId       String? // when set, confirmed questions are also added to this draft exam's paper
+  confirmedAt  DateTime?
+  createdAt    DateTime  @default(now())
+}
+
+model Exam {
+  id                String     @id @default(uuid())
+  title             String
+  startTime         DateTime
+  endTime           DateTime
+  durationMin       Int
+  status            ExamStatus @default(DRAFT)
+  resultsApprovedAt DateTime?
+  createdById       String
+  createdAt         DateTime   @default(now())
+
+  questions  ExamQuestion[]
+  enrolments Enrolment[]
+  attempts   Attempt[]
+}
+
+model ExamQuestion {
+  examId     String
+  questionId String
+  order      Int
+  exam       Exam     @relation(fields: [examId], references: [id], onDelete: Cascade)
+  question   Question @relation(fields: [questionId], references: [id])
+
+  @@id([examId, questionId])
+}
+
+model Enrolment {
+  examId String
+  userId String
+  exam   Exam   @relation(fields: [examId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id])
+
+  @@id([examId, userId])
+}
+
+model Attempt {
+  id            String        @id @default(uuid())
+  examId        String
+  userId        String
+  startedAt     DateTime      @default(now())
+  deadline      DateTime
+  lastSeenAt    DateTime      @default(now())
+  submittedAt   DateTime?
+  status        AttemptStatus @default(IN_PROGRESS)
+  // Proctor controls: a blocked attempt is paused with its remaining time frozen.
+  blockedAt         DateTime?
+  pausedRemainingMs Int?      // time left when blocked or when the attempt ended (used to reopen)
+  endReason         String?   // STUDENT | TIME_UP | PROCTOR
+  reopenCount       Int       @default(0)
+  exam          Exam          @relation(fields: [examId], references: [id])
+  user          User          @relation(fields: [userId], references: [id])
+
+  answers  Answer[]
+  events   Event[]
+  result   Result?
+  incident Incident?
+
+  @@unique([examId, userId])
+}
+
+model Answer {
+  attemptId  String
+  questionId String
+  value      Json
+  savedAt    DateTime
+  autoMark   Decimal? @db.Decimal(5, 2)
+  manualMark Decimal? @db.Decimal(5, 2)
+  comment    String?
+  attempt    Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@id([attemptId, questionId])
+}
+
+model Result {
+  attemptId        String       @id
+  objectiveTotal   Decimal      @db.Decimal(7, 2)
+  descriptiveTotal Decimal      @db.Decimal(7, 2)
+  total            Decimal      @db.Decimal(7, 2)
+  status           ResultStatus @default(DRAFT)
+  attempt          Attempt      @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+}
+
+model Event {
+  id         String    @id @default(uuid())
+  attemptId  String
+  type       EventType
+  occurredAt DateTime  @default(now())
+  snapshot   Bytes?    // small JPEG camera frame, kept as evidence for gadget / face violations
+  detail     Json?     // detection details, e.g. { device: "PHONE", label: "cell phone", confidence: 0.82, box: [x, y, w, h] }
+  attempt    Attempt   @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@index([attemptId])
+}
+
+model Incident {
+  attemptId  String    @id
+  score      Int
+  threshold  Int
+  weights    Json
+  counts     Json
+  decision   String?
+  note       String?
+  reviewerId String?
+  reviewedAt DateTime?
+  createdAt  DateTime  @default(now())
+  attempt    Attempt   @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+}
+
+model AuditLog {
+  id       BigInt   @id @default(autoincrement())
+  actorId  String?
+  action   String
+  entity   String
+  entityId String?
+  before   Json?
+  after    Json?
+  at       DateTime @default(now())
+
+  @@map("audit_log")
+}
+
+// Used by connect-pg-simple for server-side sessions.
+model Session {
+  sid    String   @id @db.VarChar
+  sess   Json     @db.Json
+  expire DateTime @db.Timestamp(6)
+
+  @@index([expire])
+  @@map("session")
+}

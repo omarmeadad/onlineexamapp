@@ -1,0 +1,11 @@
+code,type,text,marks,topic,category,option_a,option_b,option_c,option_d,correct,model_answer,tags
+MID-01,SINGLE,What port does HTTPS listen on by default?,2,Networking,Fundamentals,80,443,21,25,B,,networking;protocols;easy
+MID-02,SINGLE,Which cookie flag prevents scripts from reading a cookie?,2,Security,Web,Secure,SameSite,HttpOnly,Path,C,,security;web;easy
+MID-03,SINGLE,What is the purpose of dropout when training a neural network?,2,Deep Learning,AI,Randomly zeroes some activations to reduce overfitting,Permanently removes layers,Lowers the learning rate,Deletes noisy training samples,A,,deep-learning;regularisation;easy
+MID-04,SINGLE,Which HTTP method is safe and used to retrieve a resource?,2,Web,Fundamentals,GET,POST,PATCH,DELETE,A,,web;http;easy
+MID-05,MULTIPLE,Which of the following are examples of ensemble learning methods?,3,Machine Learning,AI,Random forest,Gradient boosting,k-nearest neighbours,Bagging,A;B;D,,machine-learning;ensembles;medium
+MID-06,SINGLE,"In public-key cryptography, which key verifies a digital signature?",2,Security,Crypto,The signer's public key,The signer's private key,A shared session key,The verifier's private key,A,,security;cryptography;medium
+MID-07,SINGLE,What port does HTTPS use by default?,2,Networking,Fundamentals,80,443,21,25,B,,networking;protocols;easy
+MID-08,DESCRIPTIVE,Explain the difference between symmetric and asymmetric encryption with one example of each.,5,Security,Crypto,,,,,,"Symmetric uses one shared key (AES); asymmetric uses a public/private key pair (RSA).",security;cryptography;medium
+MID-09,DESCRIPTIVE,Describe the bias-variance trade-off and give one way to reduce variance.,5,Machine Learning,AI,,,,,,"Simple models underfit (bias), complex models overfit (variance); bagging or pruning reduces variance.",machine-learning;generalisation;hard
+MID-10,SINGLE,Which SQL clause filters rows after grouping?,2,Databases,Fundamentals,WHERE,HAVING,ORDER BY,LIMIT,E,,databases;sql;easy

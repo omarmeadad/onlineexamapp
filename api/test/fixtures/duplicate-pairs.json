@@ -1,0 +1,1038 @@
+[
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which port does SSH use?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "What port number is used by SSH?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "same, options shuffled",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which port does SSH use?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which port does SSH use ?",
+   "options": [
+    "22",
+    "21",
+    "25",
+    "23"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "same wording pattern, different protocol",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which port does SSH use?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which port does HTTPS use?",
+   "options": [
+    "80",
+    "443",
+    "8080",
+    "22"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "same options, different answer",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which port does SSH use?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which port does SMTP use?",
+   "options": [
+    "21",
+    "22",
+    "23",
+    "25"
+   ],
+   "correct": [
+    3
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive reworded",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is overfitting in machine learning?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "The model fits noise in the training data and generalises poorly."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain what overfitting means in machine learning.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "When a model learns the training data too closely, including noise, so it performs badly on new data."
+  }
+ },
+ {
+  "label": "different",
+  "note": "opposite concept",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is overfitting in machine learning?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "The model fits noise in the training data and generalises poorly."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "What is underfitting in machine learning?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "The model is too simple to capture the pattern, so it does badly even on training data."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which activation function outputs max(0, x)?",
+   "options": [
+    "Sigmoid",
+    "Tanh",
+    "ReLU",
+    "Softmax"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "The function f(x) = max(0, x) is which activation function?",
+   "options": [
+    "Sigmoid",
+    "Tanh",
+    "ReLU",
+    "Softmax"
+   ],
+   "correct": [
+    2
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "same topic different question",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which activation function outputs max(0, x)?",
+   "options": [
+    "Sigmoid",
+    "Tanh",
+    "ReLU",
+    "Softmax"
+   ],
+   "correct": [
+    2
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which activation function outputs values between 0 and 1?",
+   "options": [
+    "Sigmoid",
+    "Tanh",
+    "ReLU",
+    "Leaky ReLU"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded stem",
+  "a": {
+   "type": "SINGLE",
+   "text": "What does CNN stand for in deep learning?",
+   "options": [
+    "Convolutional Neural Network",
+    "Connected Neural Node",
+    "Central Network Node",
+    "Computed Neural Net"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "In deep learning, CNN is short for:",
+   "options": [
+    "Convolutional Neural Network",
+    "Connected Neural Node",
+    "Central Network Node",
+    "Computed Neural Net"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "acronym swap",
+  "a": {
+   "type": "SINGLE",
+   "text": "What does CNN stand for in deep learning?",
+   "options": [
+    "Convolutional Neural Network",
+    "Connected Neural Node",
+    "Central Network Node",
+    "Computed Neural Net"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "What does RNN stand for in deep learning?",
+   "options": [
+    "Recurrent Neural Network",
+    "Random Neural Node",
+    "Recursive Network Node",
+    "Regular Neural Net"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded multiple",
+  "a": {
+   "type": "MULTIPLE",
+   "text": "Which of the following are private IPv4 address ranges?",
+   "options": [
+    "10.0.0.0/8",
+    "8.8.8.0/24",
+    "192.168.0.0/16",
+    "1.1.1.0/24"
+   ],
+   "correct": [
+    0,
+    2
+   ]
+  },
+  "b": {
+   "type": "MULTIPLE",
+   "text": "Select all private IPv4 ranges.",
+   "options": [
+    "10.0.0.0/8",
+    "8.8.8.0/24",
+    "192.168.0.0/16",
+    "1.1.1.0/24"
+   ],
+   "correct": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "same domain different question",
+  "a": {
+   "type": "MULTIPLE",
+   "text": "Which of the following are private IPv4 address ranges?",
+   "options": [
+    "10.0.0.0/8",
+    "8.8.8.0/24",
+    "192.168.0.0/16",
+    "1.1.1.0/24"
+   ],
+   "correct": [
+    0,
+    2
+   ]
+  },
+  "b": {
+   "type": "MULTIPLE",
+   "text": "Which of the following are public DNS resolvers?",
+   "options": [
+    "8.8.8.8",
+    "10.0.0.1",
+    "1.1.1.1",
+    "192.168.1.1"
+   ],
+   "correct": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "acronym expanded",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain what a CSRF attack is.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "A forged request from another site that rides on the victim's session cookie."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Describe a cross-site request forgery (CSRF) attack.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "An attacker tricks the browser into sending an authenticated request to a site where the victim is logged in."
+  }
+ },
+ {
+  "label": "different",
+  "note": "different attack",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain what a CSRF attack is.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "A forged request from another site that rides on the victim's session cookie."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain what an XSS attack is.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Injecting a script into a page so it runs in other users' browsers."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "What is the time complexity of binary search?",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Binary search runs in what time complexity?",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "different algorithm",
+  "a": {
+   "type": "SINGLE",
+   "text": "What is the time complexity of binary search?",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "What is the time complexity of merge sort?",
+   "options": [
+    "O(1)",
+    "O(log n)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "correct": [
+    3
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "heavy paraphrase",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which optimizer adapts the learning rate using estimates of first and second moments of the gradients?",
+   "options": [
+    "SGD",
+    "Adam",
+    "Momentum",
+    "Newton"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which optimiser uses running averages of the gradient and the squared gradient to adapt each parameter's learning rate?",
+   "options": [
+    "SGD",
+    "Adam",
+    "Momentum",
+    "Newton"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "different concept",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which optimizer adapts the learning rate using estimates of first and second moments of the gradients?",
+   "options": [
+    "SGD",
+    "Adam",
+    "Momentum",
+    "Newton"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which technique randomly sets activations to zero during training to reduce overfitting?",
+   "options": [
+    "Dropout",
+    "Batch norm",
+    "Adam",
+    "Pooling"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive reworded",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is the purpose of a pooling layer in a CNN?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "To downsample feature maps and add some translation invariance."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Why are pooling layers used in convolutional neural networks?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "They reduce the spatial size of feature maps and make features more robust to small shifts."
+  }
+ },
+ {
+  "label": "different",
+  "note": "related but distinct",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is the purpose of a pooling layer in a CNN?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "To downsample feature maps."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "What is the purpose of padding in a CNN?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "To keep the spatial size and let filters cover border pixels."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "Who is responsible for approving exam results before students can see them?",
+   "options": [
+    "Student",
+    "Administrator",
+    "Evaluator",
+    "Invigilator"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Before results are visible to students, which role must approve them?",
+   "options": [
+    "Student",
+    "Administrator",
+    "Evaluator",
+    "Invigilator"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "same options different answer",
+  "a": {
+   "type": "SINGLE",
+   "text": "Who is responsible for approving exam results before students can see them?",
+   "options": [
+    "Student",
+    "Administrator",
+    "Evaluator",
+    "Invigilator"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Who is responsible for marking descriptive answers?",
+   "options": [
+    "Student",
+    "Administrator",
+    "Evaluator",
+    "Invigilator"
+   ],
+   "correct": [
+    2
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "In supervised learning, what is the training data labelled with?",
+   "options": [
+    "Target outputs",
+    "Random noise",
+    "Cluster ids",
+    "Nothing"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Supervised learning trains on data that is labelled with what?",
+   "options": [
+    "Target outputs",
+    "Random noise",
+    "Cluster ids",
+    "Nothing"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "supervised vs unsupervised",
+  "a": {
+   "type": "SINGLE",
+   "text": "In supervised learning, what is the training data labelled with?",
+   "options": [
+    "Target outputs",
+    "Random noise",
+    "Cluster ids",
+    "Nothing"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which of these is an unsupervised learning algorithm?",
+   "options": [
+    "K-means",
+    "Linear regression",
+    "Logistic regression",
+    "SVM"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What does the softmax function do?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Turns a vector of scores into probabilities that sum to one."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain the role of the softmax function.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "It converts logits into a probability distribution."
+  }
+ },
+ {
+  "label": "different",
+  "note": "different function",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What does the softmax function do?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Turns scores into probabilities."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "What does the sigmoid function do?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Squashes a value into the range 0 to 1."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "HTTP status code 404 means:",
+   "options": [
+    "OK",
+    "Not Found",
+    "Forbidden",
+    "Server Error"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "What does the HTTP 404 status code indicate?",
+   "options": [
+    "OK",
+    "Not Found",
+    "Forbidden",
+    "Server Error"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "near-identical text, different code",
+  "a": {
+   "type": "SINGLE",
+   "text": "HTTP status code 404 means:",
+   "options": [
+    "OK",
+    "Not Found",
+    "Forbidden",
+    "Server Error"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "HTTP status code 403 means:",
+   "options": [
+    "OK",
+    "Not Found",
+    "Forbidden",
+    "Server Error"
+   ],
+   "correct": [
+    2
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "acronym expanded",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which data structure uses FIFO order?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which data structure follows first-in, first-out ordering?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "FIFO vs LIFO",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which data structure uses FIFO order?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which data structure uses LIFO order?",
+   "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is gradient descent?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "An iterative method that moves parameters against the gradient to reduce the loss."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Describe the gradient descent algorithm.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Repeatedly update weights in the direction of the negative gradient of the loss function."
+  }
+ },
+ {
+  "label": "different",
+  "note": "related term",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What is gradient descent?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Iteratively move against the gradient."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "What is the vanishing gradient problem?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Gradients shrink through many layers so early layers learn very slowly."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive reworded",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "Name the layer that converts the final feature maps of a CNN into class scores.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "The fully connected (dense) layer."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Which layer in a CNN maps the last feature maps to class scores?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "A fully connected layer."
+  }
+ },
+ {
+  "label": "different",
+  "note": "one word flips meaning",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which of the following is a supervised learning task?",
+   "options": [
+    "Classification",
+    "Clustering",
+    "Dimensionality reduction",
+    "Anomaly detection"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which of the following is an unsupervised learning task?",
+   "options": [
+    "Classification",
+    "Clustering",
+    "Regression",
+    "Ranking"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded",
+  "a": {
+   "type": "SINGLE",
+   "text": "The process of converting words into numeric vectors is called:",
+   "options": [
+    "Embedding",
+    "Pooling",
+    "Dropout",
+    "Padding"
+   ],
+   "correct": [
+    0
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "What is the name for mapping words to dense numeric vectors?",
+   "options": [
+    "Embedding",
+    "Pooling",
+    "Dropout",
+    "Padding"
+   ],
+   "correct": [
+    0
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "related security controls",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "What does a firewall do?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Filters network traffic using rules."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "What does an intrusion detection system do?",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Monitors traffic and raises alerts on suspicious activity."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "reworded short",
+  "a": {
+   "type": "SINGLE",
+   "text": "What is the main advantage of using HTTPS over HTTP?",
+   "options": [
+    "Faster pages",
+    "Encrypted traffic",
+    "Smaller pages",
+    "No cookies"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Why is HTTPS preferred to HTTP?",
+   "options": [
+    "Faster pages",
+    "Encrypted traffic",
+    "Smaller pages",
+    "No cookies"
+   ],
+   "correct": [
+    1
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "crypto different",
+  "a": {
+   "type": "SINGLE",
+   "text": "Which algorithm is used for public key encryption?",
+   "options": [
+    "AES",
+    "RSA",
+    "SHA-256",
+    "MD5"
+   ],
+   "correct": [
+    1
+   ]
+  },
+  "b": {
+   "type": "SINGLE",
+   "text": "Which algorithm is a hash function?",
+   "options": [
+    "AES",
+    "RSA",
+    "SHA-256",
+    "DES"
+   ],
+   "correct": [
+    2
+   ]
+  }
+ },
+ {
+  "label": "different",
+  "note": "different ML concepts",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain the bias-variance trade-off.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Simple models have high bias, complex models have high variance; the best model balances both."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain cross-validation.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Split data into folds and train on some, test on the rest, rotating to estimate performance."
+  }
+ },
+ {
+  "label": "duplicate",
+  "note": "descriptive paraphrase",
+  "a": {
+   "type": "DESCRIPTIVE",
+   "text": "Explain the bias-variance trade-off.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Simple models have high bias, complex models have high variance; the best model balances both."
+  },
+  "b": {
+   "type": "DESCRIPTIVE",
+   "text": "Describe the trade-off between bias and variance in machine learning models.",
+   "options": [],
+   "correct": [],
+   "modelAnswer": "Lowering bias usually raises variance and the other way round, so model complexity must be balanced."
+  }
+ }
+]
