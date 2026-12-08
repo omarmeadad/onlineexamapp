@@ -1,0 +1,116 @@
+/*
+ * Design tokens.
+ * Layer 1 (primitives) holds raw values. Layer 2 (semantic) maps them to roles.
+ * Components only ever use semantic tokens, so restyling = editing this file.
+ */
+
+:root {
+  /* ---- Primitives ---- */
+  --blue-50: #eff5ff;
+  --blue-100: #dbe7fe;
+  --blue-600: #2456d6;
+  --blue-700: #1c44ad;
+
+  --gray-0: #ffffff;
+  --gray-50: #f7f8fa;
+  --gray-100: #eef0f3;
+  --gray-200: #dfe3e8;
+  --gray-400: #9aa3ae;
+  --gray-600: #5b6573;
+  --gray-800: #262c35;
+  --gray-900: #14181e;
+
+  --green-50: #ecfdf3;
+  --green-700: #137a46;
+  --amber-50: #fff8e6;
+  --amber-700: #8a5a00;
+  --red-50: #fef1f1;
+  --red-600: #c9302c;
+  --red-700: #a62420;
+
+  /* ---- Semantic: colour ---- */
+  --color-bg: var(--gray-50);
+  --color-surface: var(--gray-0);
+  --color-surface-muted: var(--gray-100);
+  --color-border: var(--gray-200);
+  --color-text: var(--gray-900);
+  --color-text-muted: var(--gray-600);
+  --color-text-subtle: var(--gray-400);
+  --color-text-on-accent: var(--gray-0);
+
+  --color-accent: var(--blue-600);
+  --color-accent-hover: var(--blue-700);
+  --color-accent-soft: var(--blue-50);
+  --color-focus: var(--blue-600);
+
+  --color-success: var(--green-700);
+  --color-success-soft: var(--green-50);
+  --color-warning: var(--amber-700);
+  --color-warning-soft: var(--amber-50);
+  --color-danger: var(--red-600);
+  --color-danger-hover: var(--red-700);
+  --color-danger-soft: var(--red-50);
+
+  /* ---- Semantic: type ---- */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 650;
+  --leading: 1.5;
+
+  /* ---- Semantic: space, shape, depth ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(20 24 30 / 0.06);
+  --shadow-md: 0 4px 16px rgb(20 24 30 / 0.08);
+
+  --sidebar-width: 220px;
+  --content-max: 1080px;
+  --control-height: 2.25rem;
+  --duration-fast: 120ms;
+  --toast-width: 440px;
+  --z-overlay: 50;
+  --z-toast: 60;
+  --color-overlay: rgb(15 18 22 / 0.72);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f1216;
+    --color-surface: #171b21;
+    --color-surface-muted: #1f242b;
+    --color-border: #2c323b;
+    --color-text: #e8ebef;
+    --color-text-muted: #a3acb8;
+    --color-text-subtle: #6c7683;
+    --color-accent: #6b93f5;
+    --color-accent-hover: #8aaaf8;
+    --color-accent-soft: #1a2540;
+    --color-text-on-accent: #0f1216;
+    --color-success: #4cc38a;
+    --color-success-soft: #12271d;
+    --color-warning: #e2b14d;
+    --color-warning-soft: #2b2312;
+    --color-danger: #f0716d;
+    --color-danger-hover: #f49390;
+    --color-danger-soft: #2e1616;
+    --shadow-sm: none;
+    --shadow-md: 0 4px 16px rgb(0 0 0 / 0.4);
+  }
+}
